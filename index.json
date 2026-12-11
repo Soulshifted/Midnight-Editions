@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "edition": "008",
- "date": "2026-11-21",
- "date_label": "21 Nov 2026, 6 am",
- "master_minutes": 8.183333333333334,
- "bytes": 187392,
- "sha256": "fa467e8c784f8c926d4a44e9267b9be8b31005f5ce4ba2d0d073e2f1333bed10",
+ "edition": "009",
+ "date": "2026-12-11",
+ "date_label": "11 Dec 2026, 6 am",
+ "master_minutes": 8.016666666666667,
+ "bytes": 235412,
+ "sha256": "748a7776010bd3b1d8782dc39545cf4a3be117f791a863302c2d9d1d24ab62d7",
  "file": "latest.json"
 }
