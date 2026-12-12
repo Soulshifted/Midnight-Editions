@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "edition": "009",
+ "edition": "010",
  "date": "2026-12-11",
- "date_label": "11 Dec 2026, 6 am",
+ "date_label": "11 Dec 2026, 6 pm",
  "master_minutes": 8.016666666666667,
- "bytes": 235412,
- "sha256": "748a7776010bd3b1d8782dc39545cf4a3be117f791a863302c2d9d1d24ab62d7",
+ "bytes": 226811,
+ "sha256": "cf2b279303d11c207ddf4671af72bfce15f76942819f6ae911c7c6504a240e84",
  "file": "latest.json"
 }
